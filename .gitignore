@@ -401,3 +401,6 @@ FodyWeavers.xsd
 a.out
 *.o
 Builds/LinuxMakefile/build/
+
+# This will be generated
+.clangd
